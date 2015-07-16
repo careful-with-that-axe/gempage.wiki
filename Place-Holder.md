@@ -38,6 +38,98 @@
 * We help our volunteers become more empathetic and better communicators.
 
 
+
+
+**##Curriculum levels** (for most curricula)
+
+  **Blue**  - Totally New to Programming
+
+  **Green**  - Somewhat New to Programming
+
+  **Gold**  - Some Rails Experience
+
+  **Orange** - Other Programming Experience
+
+  **Purple** - Ready for the Next Challenge
+
+**##Curriculum levels** (for most curricula)
+
+    1. **Blue**  - Totally New to Programming
+        *Student has little or no experience with the terminal or a graphical IDE
+        *Might be familiar with HTML or CSS, but not necessarily
+        *Unfamiliar with terms like methids, arrays, lists, hashes, or dictionaries
+
+     2.  **Green**  - Somewhat New to Programming
+       *May have used the terminal a little - to change directories for example
+       *May have done an online programming tutorial or two
+       *Does not have  alot of experience with Rails
+
+      3.  **Gold**  - Some Rails Experience
+        *Comfortable using terminal, but not a power user
+        *Have general understanding of Rails app's strucutre, maybe a prior workshop or tutorial
+        *Knows how to define a method in Ruby
+        *Has decent handle on Ruby arrays and hashes
+
+      4. **Orange** - Other Programming Experience
+        *Proficient in another language and understand general programming concepts like collections and scope
+        *New to Ruby on Rails
+        *Familiar with version control and basic web architecture
+
+      5. **Purple** - Ready for the Next Challenge
+
+        *Exhausted fun of Suggestotron/Intro Rails curriculum
+        *Comfortable with terminal
+        *Want to problem solve instead of copying other's code
+        *Build an app without using scaffolds
+
+
+**##Curriculum levels** (for JS curriculum)
+
+    1. **Blue**  - No programming Experience
+
+        *Totally new to JavaScript itself
+        *Made a webpage before, maybe at a RailsBridge Front End Workshop
+        *No experience with programming languages other than HTML and CSS
+
+     2.  **Orange**  - Programmer new to Javascript
+
+       *Comfortable making a complex webpage
+       *Some experience in programming language like ActionScript, C, Java, Ruby or Python
+       *Has seen JavaScript, but didn't really understand how it worked
+
+      3.  **Purple**  - Some experience with JavaScript
+
+        *Feel comfortable writing functions and objects in JavaScript
+        *Used jQuery before, has seen Ajax request, but doesn't understand all the moving parts
+        *Interested in learning how to organize JavaScript code using models and views
+
+Slide 3
+
+Curricula Slide
+
+**##RailsBridge Curricula**
+
+  **FrontEnd**
+
+    *Frontend Curriculum - HTML + CSS for beginners - Blue/Green levels
+
+    *JavaScript Snake Game - Beginner Specific Curriculum - Blue/Green level
+
+    *JavaScript To Do LIst - Gold/Orange Levels
+
+    *JavaScript To Do List With React - Orange/Purple Levels
+
+  **Rails**
+
+    *Intro to Rails - Classic Suggestotron Curriculum - Blue/Green Levels
+
+    *Job Board - Build a Simple Job Board - Green/Gold levels
+
+    *Message Board - Orange/Purple Levels
+
+
+
+
 ### Discussion is key!
 ### Don't let the presenter(s) do all the talking!
 
